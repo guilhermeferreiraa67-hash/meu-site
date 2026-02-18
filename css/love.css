@@ -1,0 +1,9 @@
+.Love_You{
+    position: absolute;
+    width: 90%;
+    font-size: 2rem;
+    font-family: "Eu te amo Victoria";
+    height: var(--letter-love);
+    transform: translateX(-50%);
+    background: var(--letter);
+}
